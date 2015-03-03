@@ -1,6 +1,6 @@
 ## Tere tulemas TTÜ toitlustus projekti wiki lehele.  <br>
 
-
+### Elevator test statement
 **For**: any hungry public user on internet <br>
 **Who**: want’s to have service for finding nearest diner where to eat food that she/he prefers	 <br>
 **The**:  Dining information service is a web based application <br>
