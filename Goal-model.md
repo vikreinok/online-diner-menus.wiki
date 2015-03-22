@@ -1,0 +1,1 @@
+![](http://www.upload.ee/image/4589023/Goal_model_v3.jpg)
