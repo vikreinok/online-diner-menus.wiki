@@ -2,7 +2,7 @@
 * Analüüs tehtud. Andmemudelid enamvähem stabiliseerunud.
 * Demo
 
-## Teine interatsioon -  8 või 15 aprill
+## Teine interatsioon - 6 või 13 mai
 * Õigel arhetektuuril funktsionaalne protottüüp
 * ...
 ## Teine interatsioon - 6 või 13 mai
