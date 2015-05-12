@@ -19,4 +19,10 @@ Siia tuleb projekti kirjeldus, visioon ja eesmärk.
 Söögikohtade menüü haldamine: http://imbi.ld.ttu.ee:443/catering-ui/ <br>
 Testkasutaja: admin Parool: admin <br>
 <br>
-Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https://drive.google.com/file/d/0BwOq6Bc34nmkQjllVldZMk1xdnc/view?usp=sharing
+Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https://drive.google.com/file/d/0BwOq6Bc34nmkQjllVldZMk1xdnc/view?usp=sharing <br>
+<br>
+##UI testid:<br>
+![](https://drive.google.com/file/d/0BwOq6Bc34nmkWkY4WWpEa0dMVFE/view?usp=sharing) <br>
+<br>
+##Unit testid<br>
+![](https://drive.google.com/file/d/0BwOq6Bc34nmkZmVwNWNqOTFPV1U/view?usp=sharing)<br>
