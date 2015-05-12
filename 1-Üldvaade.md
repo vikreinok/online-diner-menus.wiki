@@ -17,4 +17,5 @@ Siia tuleb projekti kirjldus, visioon ja eesmärk.
 ## Prototüüp:
 Söögikohtade menüü haldamine: http://imbi.ld.ttu.ee:443/catering-ui/ <br>
 Testkasutaja: admin Parool: admin <br>
+<br>
 Mobiilirakendust on võimalik Androidi või iOS süsteemile alla laadida:
