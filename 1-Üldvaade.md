@@ -3,7 +3,6 @@
 ### Kirjeldus
 Tegemist on projektiga, mille idee tekkis koolis. Oli vaja ideed ja mõte peatus söögikohtadel, TTÜs on mitu söögikohta ning nende menüü on erinev ja ei ole kuskil nähtav. Mingi osa on juba valmis tehtud eelmise semestri jooksul kuid on veel ühtteist täiendada. Lõppprodukti põhiprobleemiks on ilmselt kõigi söögikohtade nõusoleku saamine, et nad hakkaksid seda infot ka aktiivselt uuendama ja nõusoleku täitmine. Tellija vajadus on leida kiirelt söögikoht kus ta saaks süüa endale meeldivat toitu ning leiaks selle info kiirelt.
 Kasutame agiilset arendusmeetodit. Kasutame GitHubi Issue listi.
-Siia tuleb projekti kirjeldus, visioon ja eesmärk.
 
 ### Elevator test statement
 **For**: any hungry public user on internet <br>
