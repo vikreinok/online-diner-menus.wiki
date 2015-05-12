@@ -1,7 +1,7 @@
 #Mobiili rakendus
 
 ##Visuaalne pool:
-	Värvilahendus võiks olla väga minimalistik, must, sinine ja valge.
+Värvilahendus võiks olla väga minimalistik, must, sinine ja valge.
 
 Pealeht: all reas olev menüüriba ning nimekiri dineritest.
 Menüü valikud: Home, Favorites, Messages, Profile
@@ -27,5 +27,9 @@ Menüü vaade: Peab nägema menüüd ning saama seda kommenteerida.
 Profile: Saab määrata oma preference.
 Favorites: Saab näha oma määratud lemmik dinereid ning neid eemaldada.
 
+#Backend ehk dinerite haldamise rakendus
+
+#Visuaalne pool:
+Lihtne disain.
 
 
