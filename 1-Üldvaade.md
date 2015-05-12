@@ -22,7 +22,7 @@ Testkasutaja: admin Parool: admin <br>
 Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https://drive.google.com/file/d/0BwOq6Bc34nmkQjllVldZMk1xdnc/view?usp=sharing <br>
 <br>
 ##UI testid:<br>
-![](https://drive.google.com/file/d/0BwOq6Bc34nmkWkY4WWpEa0dMVFE/view?usp=sharing) <br>
+![](https://drive.google.com/open?id=0BwOq6Bc34nmkWkY4WWpEa0dMVFE&authuser=0) <br>
 <br>
 ##Unit testid<br>
-![](https://drive.google.com/file/d/0BwOq6Bc34nmkZmVwNWNqOTFPV1U/view?usp=sharing)<br>
+![](https://drive.google.com/open?id=0BwOq6Bc34nmkZmVwNWNqOTFPV1U&authuser=0)<br>
