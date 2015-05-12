@@ -15,7 +15,7 @@ Kasutame agiilset arendusmeetodit. Kasutame GitHubi Issue listi.
 
 
 ## Rakendus:
-Söögikohtade menüü haldamine: http://imbi.ld.ttu.ee:443/catering-ui/ <br>
+Söögikohtade haldamine: http://imbi.ld.ttu.ee:443/catering-ui/ <br>
 Testkasutaja: admin Parool: admin <br>
 <br>
 Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https://drive.google.com/file/d/0BwOq6Bc34nmkQjllVldZMk1xdnc/view?usp=sharing <br>
