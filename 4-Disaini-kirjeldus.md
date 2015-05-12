@@ -29,7 +29,19 @@ Favorites: Saab näha oma määratud lemmik dinereid ning neid eemaldada.
 
 #Backend ehk dinerite haldamise rakendus
 
-#Visuaalne pool:
-Lihtne disain.
+##Visuaalne pool:
+Lihtne disain. Võimalusel kasutada Bootstrapi.
+Üleval menüü riba, paremal login ja otsing.
+Diners menüü all oleks piltidega dinerite nimekiri.
+Kui valida diner siis näeb dineri menüüs.
+Kui on sisse loginud siis saab menüüd ka muuta.
+Lisaks menüü real nupud add diner ja add menu.
+
+##Funktsionaalne pool:
+Peab saama näha kõik dinereid, mis on lisatud.
+Kui ei ole sisse logitud, siis ei tohi saada lisada dinereid ja menusi.
+Kui on sisse logitud siis peab saama lisada dinereid ja menusi.
+Dinerite lisamisel peab saama lisada kirjeldust ja pilti.
+Menu itemite lisamisel peab saama lisada foot type, nime ja hinnda.
 
 
