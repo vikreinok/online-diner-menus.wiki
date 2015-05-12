@@ -15,7 +15,7 @@ Siia tuleb projekti kirjeldus, visioon ja eesmärk.
 
 
 
-## Prototüüp:
+## Rakendus:
 Söögikohtade menüü haldamine: http://imbi.ld.ttu.ee:443/catering-ui/ <br>
 Testkasutaja: admin Parool: admin <br>
 <br>
