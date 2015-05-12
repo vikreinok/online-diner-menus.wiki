@@ -1,6 +1,6 @@
-Mobiili rakendus
+#Mobiili rakendus
 
-Visuaalne pool:
+##Visuaalne pool:
 	Värvilahendus võiks olla väga minimalistik, must, sinine ja valge.
 
 Pealeht: all reas olev menüüriba ning nimekiri dineritest.
@@ -20,7 +20,7 @@ Messages menüü: tuleviku funktsionaalsuse jaoks. Sõnumit, teavitused paremate
 
 
 
-Funktsionaalne pool:
+##Funktsionaalne pool:
 
 Pealeht: User peab nägema listi kõikidest dineritest ja mitte nägema profiili osa.
 Menüü vaade: Peab nägema menüüd ning saama seda kommenteerida.
