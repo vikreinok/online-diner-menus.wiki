@@ -11,3 +11,9 @@ Siia tuleb projekti kirjldus, visioon ja eesmärk.
 **That**: finds nearest diner which suits for the client taking into account her/his preferences <br>
 **Unlike**: other diner service content on homepage or social media walls <br>
 **Our product**: is mobile, simple in use and design that  unlike others provides united content of interest <br>
+
+
+
+Prototüüp:
+Söögikohtade menüü haldamine: http://imbi.ld.ttu.ee:443/catering-ui/
+Mobiilirakendust on võimalik Androidi või iOS süsteemile alla laadida:
