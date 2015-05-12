@@ -25,3 +25,12 @@ Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https:/
 <br>
 ##Unit testid<br>
 ![](https://lh4.googleusercontent.com/sGJBwlpoOAoxblcCqmhrajnsGpXVMJ1vz15K1w3Lwq8r7qi39IeDiOFDxSYhk-ACtajBcq2TBvrIff8=w1342-h479)<br>
+
+<br>
+![](http://www.upload.ee/image/4720715/Screenshot_2015-04-22-14-13-30.png)
+<br>
+![](http://www.upload.ee/image/4720717/Screenshot_2015-04-22-14-14-12.png)
+<br>
+<br>
+<br>
+<br>
