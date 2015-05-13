@@ -28,9 +28,9 @@ Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https:/
 
 <br>
 ##Pildid mobiilirakendusest<br>
-![](http://www.upload.ee/image/4720715/Screenshot_2015-04-22-14-13-30.png)
+![](https://lh3.googleusercontent.com/PJsbV13gw12J_OkLWEukTQmJiSkjOQiCQfhO5-154sIYZpzawHBVHZOSPIXdYo2p77VZ5w=w1497-h719)
 <br>
-![](http://www.upload.ee/image/4720717/Screenshot_2015-04-22-14-14-12.png)
+![](https://lh4.googleusercontent.com/la3aeI7Ml1w8qIcSO7mhShbuRQWB4d34blsMRKQecz-tm3eVWkewLaDngIa_zgz6HRCaCA=w1497-h719)
 <br>
 <br>
 <br>
