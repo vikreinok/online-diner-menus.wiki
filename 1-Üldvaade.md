@@ -21,17 +21,23 @@ Testkasutaja: admin Parool: admin <br>
 Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https://drive.google.com/file/d/0BwOq6Bc34nmkQjllVldZMk1xdnc/view?usp=sharing <br>
 <br>
 ##UI testid:<br>
-![](https://lh3.googleusercontent.com/8FF2VyVZ7XjKBpkpJlnXQ5NojkHApg3yglBiL09oGi6xUO0ISv_eiSx3ij8rz_cSeBdmwQ=w1497-h719) <br>
+![](http://pasteboard.co/tyUGQVL.jpg) <br>
 <br>
 ##Unit testid<br>
-![](https://lh5.googleusercontent.com/dLTbVq2xfqx-GcKUc3ishK1aYY2ZgNTTmT3qG69DrrLsaGaEx_FCEPwteLlnJ8Y_R33BNA=w1497-h719)<br>
+![](http://pasteboard.co/tzC62bW.jpg)<br>
 
 <br>
 ##Pildid mobiilirakendusest<br>
-![](https://lh3.googleusercontent.com/PJsbV13gw12J_OkLWEukTQmJiSkjOQiCQfhO5-154sIYZpzawHBVHZOSPIXdYo2p77VZ5w=w1497-h719)
+![](http://pasteboard.co/tzRcBfB.png)
 <br>
-![](https://lh4.googleusercontent.com/la3aeI7Ml1w8qIcSO7mhShbuRQWB4d34blsMRKQecz-tm3eVWkewLaDngIa_zgz6HRCaCA=w1497-h719)
+![](http://pasteboard.co/tzTsy2j.png)
 <br>
 <br>
+![](http://pasteboard.co/tzWdRzZ.png)
 <br>
+<br>
+![](http://pasteboard.co/tzYHZPh.png)
+<br>
+<br>
+![](http://pasteboard.co/tA1renG.png)
 <br>
