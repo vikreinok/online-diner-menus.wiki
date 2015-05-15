@@ -21,22 +21,22 @@ Testkasutaja: admin Parool: admin <br>
 Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https://drive.google.com/file/d/0BwOq6Bc34nmkQjllVldZMk1xdnc/view?usp=sharing <br>
 <br>
 ##UI testid:<br>
-![](http://pasteboard.co/tyUGQVL.jpg) <br>
+![](https://cdn.pbrd.co/images/tyUGQVL.jpg) <br>
 <br>
 ##Unit testid<br>
-![](http://pasteboard.co/tzC62bW.jpg)<br>
+![](https://cdn.pbrd.co/images/tzC62bW.jpg)<br>
 
 <br>
 ##Pildid mobiilirakendusest<br>
-![](http://pasteboard.co/tzRcBfB.png)
+![](https://cdn.pbrd.co/images/tzRcBfB.png)
 <br>
-![](http://pasteboard.co/tzTsy2j.png)
-<br>
-<br>
-![](http://pasteboard.co/tzWdRzZ.png)
+![](https://cdn.pbrd.co/images/tzTsy2j.png)
 <br>
 <br>
-![](http://pasteboard.co/tzYHZPh.png)
+![](https://cdn.pbrd.co/images/tzWdRzZ.png)
 <br>
 <br>
-![](http://pasteboard.co/tA1renG.png)
+![](https://cdn.pbrd.co/images/tzYHZPh.png)
+<br>
+<br>
+![](https://cdn.pbrd.co/images/tA1renG.png)
