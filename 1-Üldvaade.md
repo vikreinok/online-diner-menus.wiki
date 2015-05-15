@@ -40,4 +40,3 @@ Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https:/
 <br>
 <br>
 ![](http://pasteboard.co/tA1renG.png)
-<br>
