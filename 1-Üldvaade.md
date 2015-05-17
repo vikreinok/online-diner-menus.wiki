@@ -18,7 +18,7 @@ Kasutame agiilset arendusmeetodit. Kasutame GitHubi Issue listi.
 Söögikohtade haldamine: http://imbi.ld.ttu.ee:443/catering-ui/ <br>
 Testkasutaja: admin Parool: admin <br>
 
-###Teenuste dokumentatsioon: http://imbi.ld.ttu.ee:443/catering-ui/jsondoc-ui.html
+Teenuste dokumentatsioon: http://imbi.ld.ttu.ee:443/catering-ui/jsondoc-ui.html
 <br>
 Mobiilirakendust on võimalik Androidi süsteemile alla laadida siit:<br>https://drive.google.com/file/d/0BwOq6Bc34nmkQjllVldZMk1xdnc/view?usp=sharing <br>
 <br>
