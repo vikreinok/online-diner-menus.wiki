@@ -1,5 +1,5 @@
 ## Esimene iteratsioon - 18 25 märts
-* Analüüs tehtud. Andmemudelid enamvähem stabiliseerunud.
+* Analüüs tehtud. Andmemudelid enam-vähem stabiliseerunud.
 * Demo
 
 ## Teine iteratsioon - 8 või 15 aprill
