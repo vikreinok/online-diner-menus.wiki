@@ -3,7 +3,7 @@
 * Demo
 
 ## Teine iteratsioon - 8 või 15 aprill
-* Õigel arhetektuuril funktsionaalne protottüüp
+* Õigel arhetektuuril funktsionaalne prototüüp
 
 ## Kolmas iteratsioon - 6 või 13 mai
 * Dokumentatsioon
